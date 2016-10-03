@@ -1,6 +1,10 @@
 # Health Tracker
 
-## 1.Member Requirements:   
+## 1.User Requirements:   
+1.1 Users must be able to sign in or sign up to the system.
+1.2 User must be able to initialize his/her profile.
+   1.2.1 User must be able to enter weight.
+   1.2.2 User must be able to enter height.
 1.1 Members must identify producers.  
 1.2 Members must be able to do selling / packaging / stocking items.  
 1.3 Members must be able to volunteer for the work that the system announced.  
