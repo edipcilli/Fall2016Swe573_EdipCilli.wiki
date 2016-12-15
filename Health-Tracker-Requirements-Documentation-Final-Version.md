@@ -54,3 +54,11 @@
 12) User must be able to see current BMI after entering the information above.  
 13) User must be able to save the information above and directed to main page.  
 
+
+### Food Details Page
+1) User must be able to see the food details as nutrition values when coming from the main page. 
+
+### Exercise Details Page
+1) User must be able to see the exercise details when coming from the main page. 
+     
+   
