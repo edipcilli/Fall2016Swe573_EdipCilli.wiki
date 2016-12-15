@@ -27,3 +27,9 @@
 6) User must be able to add exercises by clicking on add exercise button.  
 7) User must be able to see exercise details by clicking on it. 
 
+### History Page
+1) User must be able to go to other pages by clicking the menü items.     
+2) user must be able to see the days information he/she has chosen as the total calory he/she can take, calories taken by the eaten food, calories spend by the exercises and remaining calories he she can take.     
+3) User must be able to see food details by clicking on it.   
+4) User must be able to see total nutritions he/she take in that day.  
+5) User must be able to see exercise details by clicking on it.    
