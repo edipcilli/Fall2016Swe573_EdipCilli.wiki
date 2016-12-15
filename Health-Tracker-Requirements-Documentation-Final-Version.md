@@ -18,5 +18,12 @@
 12) User must be able to see current BMI after entering the information above.  
 13) User must be able to save the information above and directed to main page.  
 
-
+### Main Page
+1) User must be able to go to other pages by clicking the menü items.    
+2) user must be able to see current day's information as the total calory he/she can take, calories taken by the eaten food, calories spend by the exercises and remaining calories he she can take.  
+3) User must be able to add food by clicking the add food button.  
+4) User must be able to see food details by clicking on it.  
+5) User must be able to see total nutritions he/she take in current day.   
+6) User must be able to add exercises by clicking on add exercise button.  
+7) User must be able to see exercise details by clicking on it. 
 
