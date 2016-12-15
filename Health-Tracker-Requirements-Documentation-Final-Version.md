@@ -32,4 +32,9 @@
 2) user must be able to see the days information he/she has chosen as the total calory he/she can take, calories taken by the eaten food, calories spend by the exercises and remaining calories he she can take.     
 3) User must be able to see food details by clicking on it.   
 4) User must be able to see total nutritions he/she take in that day.  
-5) User must be able to see exercise details by clicking on it.    
+5) User must be able to see exercise details by clicking on it.  
+
+### Progress Page
+1) User must be able to see weight/time chart according to the dates he/she enters.      
+2) User must be able to see food calories/time chart according to the dates he/she enters.  
+3) User must be able to see exercise calories/time chart according to the dates he/she enters.   
